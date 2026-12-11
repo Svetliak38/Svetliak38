@@ -8,6 +8,7 @@
 
 | Репозиторий | Что это |
 |---|---|
+| [**LocalHub**](https://github.com/Svetliak38/LocalHub) | Локальный учебный мост к LLM: 66 уроков, Ollama, без облака. Python, WebView2; код MIT, уроки CC BY-SA 4.0 |
 | [**DocSorter**](https://github.com/Svetliak38/DocSorter) | Офлайн-разбор пачки сканов: СМГС, ГУ-27, ГУ-2б, коносаменты, акты и счёта-фактуры — распознаёт, переименовывает, раскладывает по папкам и собирает реестр Excel. C#/.NET 9, WPF, Windows OCR; пилот 0.3.6 |
 | [**netguardian**](https://github.com/Svetliak38/netguardian) | Консольная утилита для Windows: находит адрес, который реально принимает соединение, проверяет его по TCP и TLS и закрепляет в `hosts` обратимо. Python без внешних зависимостей, 181 тест; проект закрыт на 3.1.7 |
 | [**infra-labs**](https://github.com/Svetliak38/infra-labs) | Runbook развёртывания Debian-сервера и идемпотентный установщик SOCKS5 для парка машин |
